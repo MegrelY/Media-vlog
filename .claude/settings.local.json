@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(py:*)",
+      "Bash(.venvScriptspip.exe install -r requirements.txt)",
+      "Bash(.venv/Scripts/pip.exe install:*)",
+      "Bash(claude mcp:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(claude restart)",
+      "Bash(rm:*)",
+      "Bash(git commit:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

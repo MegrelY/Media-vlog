@@ -1,0 +1,10 @@
+fastapi
+streamlit
+uvicorn
+openai-whisper
+yt-dlp
+openai
+pydub
+requests
+python-multipart
+aiofiles
